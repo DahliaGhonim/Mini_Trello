@@ -2,6 +2,9 @@
 
 A lightweight, feature-rich task management application inspired by Atlassian Trello. Built with Ruby on Rails, Mini-Trello provides an intuitive drag-and-drop interface for organizing tasks across boards, lists, and cards.
 
+## 🔗 Live Demo
+[View Live Site](https://mini-trello-vw43.onrender.com//)
+
 ## Features
 
 - **User Authentication**: Secure user registration and login powered by Devise
